@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tabuada</title>
+</head>
+<body>
+    <h1>tabuada</h1>
+    <p>insira o valor para gerar a tabuada</p>
+  <input type="text" id="valor" maxlength="3" placeholder="insira o valor" oninput="this.value = this.value.replace(/[^0-9]/, '')">
+ <br><br>
+    <button onclick="calcular()">gerar</button>
+
+    <h2 id="res"></h2>
+</body>
+<script src="js.js"></script>
+</html>
+
+
+<!--  this.value.replace(/[^0-9]/, '')">
+  
+       deve tar perguntando que merda e essa né?vamos la
+
+       /  / define uma expressão
+
+       ^ dentro do colchete [^...] significa oq estiver dentro e permetido.
+
+        0-9 permetido
+
+
+        e o g e global tem q tar ai
+-->

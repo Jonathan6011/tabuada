@@ -1,0 +1,78 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f4f8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  padding: 40px 20px;
+  color: #333;
+}
+
+/* Título principal */
+h1 {
+  margin-bottom: 10px;
+  color: #007acc;
+}
+
+/* Parágrafo explicativo */
+p {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* Input */
+input[type="text"] {
+  padding: 10px 15px;
+  font-size: 1.1rem;
+  width: 250px;
+  border: 2px solid #007acc;
+  border-radius: 5px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus {
+  border-color: #005f99;
+}
+
+/* Botão */
+button {
+  padding: 10px 25px;
+  font-size: 1.1rem;
+  background-color: #007acc;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  margin-left: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #005f99;
+}
+
+/* Resultado */
+#res {
+  margin-top: 30px;
+  font-size: 1.3rem;
+  line-height: 1.5;
+  color: #222;
+  background-color: #e1f0ff;
+  padding: 15px 20px;
+  border-radius: 8px;
+  width: 300px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  white-space: pre-line; /* mantém quebras de linha */
+}
